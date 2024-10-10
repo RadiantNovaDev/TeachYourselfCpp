@@ -4,7 +4,7 @@
 
 class A
 {
-    int value = 0;
+    int value;
 
 public:
     void set(int value) { this->value = value; }
@@ -17,6 +17,7 @@ void A::foo()
     {
         std::cout << value << std::endl;
     };
+    value = 0;
     lambda();
 }
 
